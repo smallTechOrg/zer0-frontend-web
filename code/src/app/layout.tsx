@@ -1,22 +1,26 @@
 import type { Metadata } from "next";
-import { Montserrat, Outfit } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import NetworkStatusBanner from "./components/common/networkStatus";
 import Script from "next/script";
 import { AnalyticsProvider } from "./lib/analyticsProvider";
 
-const outfit = Outfit({
+// Fonts are self-hosted (variable woff2, Latin subset, from Google Fonts; SIL Open Font License, see
+// fonts/OFL.txt): the build no longer downloads them, so it cannot fail when Google Fonts is slow or odd.
+const outfit = localFont({
+  src: "./fonts/outfit-latin.woff2",
   variable: "--font-outfit",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
+  weight: "300 800",
+  display: "swap",
 });
 
 // Brand font for the Zer0 umbrella homepage (smallTech brand: Montserrat only).
 // Only exposes a CSS variable; pages opt in via the .zer0-brand wrapper.
-const montserrat = Montserrat({
+const montserrat = localFont({
+  src: "./fonts/montserrat-latin.woff2",
   variable: "--font-montserrat",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: "400 700",
+  display: "swap",
 });
 
 // SEO metadata applied to every page as defaults.
