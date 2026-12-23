@@ -3,7 +3,7 @@
    this page and still need the owner's review. Voice: brief, confident, product-led. */
 
 export const CONTACT_EMAIL = "contact@smalltech.in";
-export const TRAINING_URL = "https://smalltech.in/#training";
+export const TRAINING_URL = "https://smalltech.in/?utm_source=st-zer0#training";
 
 export const hero = {
   eyebrow: "Zer0 by smallTech",

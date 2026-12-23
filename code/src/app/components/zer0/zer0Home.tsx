@@ -297,7 +297,7 @@ export default function Zer0Home() {
           <div className="flex items-center gap-3">
             <Wordmark />
             <span className="text-muted text-[14px] font-[500]">by</span>
-            <a href="https://smalltech.in" aria-label="smallTech">
+            <a href="https://smalltech.in/?utm_source=st-zer0" aria-label="smallTech">
               {/* Supplied lockup — never retype. h-9 renders ~163px wide (min 120px). */}
               <Image src="/logo-smalltech.svg" alt="smallTech" width={416} height={92} className="h-9 w-auto" />
             </a>
