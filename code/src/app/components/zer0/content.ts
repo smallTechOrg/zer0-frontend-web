@@ -76,25 +76,39 @@ export const products: Product[] = [
   },
   {
     title: "chatbot0",
-    description: "An AI chat agent on your website. Answers visitors, captures leads, hands you the warm conversation.",
+    description: "An AI chat agent on your website and WhatsApp. Answers customers, captures leads, lets you take over any chat.",
     url: "https://chatbot0.smalltech.in",
     cta: "Visit chatbot0",
   },
   {
     title: "workshop0",
-    description: "Hands-on workshops, run live. Milestones, one-tap join, a real-time room dashboard.",
-    url: "https://github.com/smallTechOrg/workshop0",
-    cta: "View on GitHub",
+    description: "The Trainer Network for Gen AI trainers. Drop your CV, get matched to workshops and roles.",
+    url: "https://workshop0.smalltech.in",
+    cta: "Visit workshop0",
   },
   {
-    title: "data0",
-    description: "Ask your data anything. Plain-English answers, with charts.",
+    title: "code0",
+    description: "Describe an idea, get a working app. A few quick questions, then a live demo link.",
+    url: "https://code0.smalltech.in",
+    cta: "Visit code0",
   },
   {
     title: "cloud0",
-    description: "Cloud spend and errors, under control. Billing reports, alerts, error tracking.",
-    url: "https://github.com/smallTechOrg/cloud0",
-    cta: "View on GitHub",
+    description: "What needs attention in your Google Cloud. Issues, cost by product, what to fix first.",
+    url: "https://cloud0.smalltech.in",
+    cta: "Visit cloud0",
+  },
+  {
+    title: "router0",
+    description: "One OpenAI-compatible endpoint. Your keys, any model, automatic failover.",
+    url: "https://router0.smalltech.in",
+    cta: "Visit router0",
+  },
+  {
+    title: "scraper0",
+    description: "Websites into structured data. AI learns each site once, then every read runs without it.",
+    url: "https://scraper0.smalltech.in",
+    cta: "Visit scraper0",
   },
   {
     title: "zero-shot-harness",
@@ -108,7 +122,7 @@ export const products: Product[] = [
 export const upcoming: { title: string; description: string }[] = [
   { title: "inbox0", description: "Every inbox, triaged. Email, WhatsApp, Instagram, LinkedIn." },
   { title: "recruiter0", description: "Hiring on autopilot. Sourcing to shortlist." },
-  { title: "router0", description: "Free-tier inference, pooled across providers." },
+  { title: "account0", description: "Back office and compliance, on autopilot. Books, GST, TDS." },
 ];
 
 export const principles = [
